@@ -13,7 +13,7 @@ create table NOMBRETABLA(
  ); 
 ```
 
-Para ver la estructura de tablas usamos e siguiente procedimiento almacenado
+Para ver la estructura de tablas usamos el siguiente procedimiento almacenado
 
 `exec sp_columns usuarios;`
 
